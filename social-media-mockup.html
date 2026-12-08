@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rodris Design | Social Media Mockup</title>
+<link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+<style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+        background: #f4f4f4;
+        color: #222;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .topbar {
+        height: 62px;
+        background: #fff;
+        border-bottom: 1px solid #ddd;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 max(5%, calc((100% - 980px) / 2));
+    }
+    .brand {
+        font: 30px "Satisfy", cursive;
+        color: #111;
+        text-decoration: none;
+    }
+    .top-label { font-size: 12px; color: #777; letter-spacing: 1px; }
+    main {
+        width: 900px;
+        max-width: 94%;
+        margin: 38px auto 60px;
+        background: #fff;
+        border: 1px solid #e1e1e1;
+        border-radius: 4px;
+        overflow: hidden;
+    }
+    .profile {
+        display: flex;
+        gap: 55px;
+        align-items: center;
+        padding: 38px 7%;
+        border-bottom: 1px solid #eee;
+    }
+    .avatar {
+        width: 132px;
+        height: 132px;
+        flex: 0 0 132px;
+        border-radius: 50%;
+        background: #171717;
+        color: #fff;
+        display: grid;
+        place-items: center;
+        border: 5px solid #d7f1ef;
+        font: 44px "Satisfy", cursive;
+    }
+    .profile-info { flex: 1; min-width: 0; }
+    .profile-heading {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-bottom: 18px;
+    }
+    h1 { font-size: 24px; font-weight: 400; }
+    .follow {
+        background: #00a9a4;
+        color: white;
+        text-decoration: none;
+        padding: 8px 22px;
+        border-radius: 5px;
+        font-size: 14px;
+        font-weight: bold;
+    }
+    .stats { display: flex; gap: 28px; margin-bottom: 17px; font-size: 14px; }
+    .stats strong { font-weight: 700; }
+    .bio { font-size: 14px; line-height: 1.6; }
+    .bio strong { display: block; }
+    .bio a { color: #008d89; text-decoration: none; }
+    .highlights {
+        display: flex;
+        gap: 28px;
+        padding: 22px 7% 26px;
+        border-bottom: 1px solid #eee;
+    }
+    .highlight { width: 76px; text-align: center; font-size: 12px; }
+    .highlight-circle {
+        width: 66px; height: 66px; margin: 0 auto 8px;
+        border: 1px solid #bbb; border-radius: 50%;
+        display: grid; place-items: center; background: #f2f2f2;
+        color: #008d89; font-size: 23px;
+    }
+    .section-label {
+        text-align: center;
+        padding: 17px;
+        color: #555;
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3px;
+        padding: 0 3px 3px;
+    }
+    .post {
+        position: relative;
+        aspect-ratio: 1 / 1;
+        overflow: hidden;
+        background: #e5e5e5;
+        display: block;
+    }
+    .post img {
+        width: 100%; height: 100%; object-fit: cover; display: block;
+        transition: transform .35s ease, filter .35s ease;
+    }
+    .post:hover img { transform: scale(1.05); filter: brightness(.72); }
+    .post-caption {
+        position: absolute; inset: 0; display: grid; place-items: center;
+        color: #fff; font-size: 14px; font-weight: bold; text-align: center;
+        opacity: 0; transition: opacity .3s ease; padding: 12px;
+    }
+    .post:hover .post-caption { opacity: 1; }
+    .post-fallback {
+        position: absolute; inset: 0; display: grid; place-items: center;
+        padding: 18px; text-align: center; color: #333;
+        font-family: Georgia, serif; font-size: 20px;
+    }
+    .footer {
+        padding: 22px;
+        text-align: center;
+        color: #777;
+        font-size: 12px;
+        line-height: 1.6;
+        border-top: 1px solid #eee;
+    }
+    @media (max-width: 620px) {
+        main { margin-top: 15px; }
+        .profile { gap: 20px; padding: 26px 5%; align-items: flex-start; }
+        .avatar { width: 86px; height: 86px; flex-basis: 86px; font-size: 32px; }
+        h1 { font-size: 19px; }
+        .profile-heading { gap: 9px; margin-bottom: 12px; }
+        .follow { padding: 7px 14px; }
+        .stats { gap: 13px; font-size: 12px; }
+        .bio { font-size: 12px; }
+        .highlights { gap: 15px; padding-left: 5%; }
+        .highlight { width: 64px; }
+        .highlight-circle { width: 58px; height: 58px; }
+    }
+</style>
+</head>
+<body>
+<header class="topbar">
+    <a class="brand" href="portfolio.html">rodris.design</a>
+    <span class="top-label">SOCIAL MEDIA CONCEPT</span>
+</header>
+
+<main>
+    <section class="profile">
+        <div class="avatar" aria-label="Rodris Design profile logo">rd.</div>
+        <div class="profile-info">
+            <div class="profile-heading">
+                <h1>rodris.design</h1>
+                <a class="follow" href="portfolio.html">View Portfolio</a>
+            </div>
+            <div class="stats">
+                <span><strong>3</strong> posts</span>
+                <span><strong>Graphic Design</strong></span>
+                <span><strong>Las Vegas</strong></span>
+            </div>
+            <p class="bio">
+                <strong>Rodris Design | Creative Portfolio</strong>
+                Graphic design, typography & visual experiments.<br>
+                Posters • Album artwork • Type design<br>
+                <a href="portfolio.html">View the full portfolio ↗</a>
+            </p>
+        </div>
+    </section>
+
+    <section class="highlights" aria-label="Profile categories">
+        <div class="highlight"><div class="highlight-circle">✳</div>Artwork</div>
+        <div class="highlight"><div class="highlight-circle">Aa</div>Typography</div>
+        <div class="highlight"><div class="highlight-circle">▣</div>Posters</div>
+    </section>
+
+    <div class="section-label">PORTFOLIO POSTS</div>
+    <section class="grid" aria-label="Graphic design posts">
+        <a class="post" href="lovely%20ladies%20cover.jpg" target="_blank" rel="noopener">
+            <img src="lovely%20ladies%20cover.jpg" alt="Lovely Ladies punk rock album cover"
+                 onerror="this.style.display='none'">
+            <span class="post-fallback">PUNK ROCK<br>ALBUM ART</span>
+            <span class="post-caption">Lovely Ladies — Punk Rock Album Cover</span>
+        </a>
+        <a class="post" href="Compare%20and%20contrast%20type2.jpg" target="_blank" rel="noopener">
+            <img src="Compare%20and%20contrast%20type2.jpg" alt="Typography comparison design"
+                 onerror="this.style.display='none'">
+            <span class="post-fallback">TYPE<br>STUDY</span>
+            <span class="post-caption">Typography — Compare & Contrast</span>
+        </a>
+        <a class="post" href="silent%20orbit%20poster.jpg" target="_blank" rel="noopener">
+            <img src="silent%20orbit%20poster.jpg" alt="Silent Orbit science fiction movie poster"
+                 onerror="this.style.display='none'">
+            <span class="post-fallback">SILENT<br>ORBIT</span>
+            <span class="post-caption">Silent Orbit — Sci-Fi Movie Poster</span>
+        </a>
+    </section>
+
+    <footer class="footer">
+        Social media page mockup for a graphic design portfolio.<br>
+        Select a post to view the original artwork. Visit the portfolio link above to explore more.
+    </footer>
+</main>
+</body>
+</html>
